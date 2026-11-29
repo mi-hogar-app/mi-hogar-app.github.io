@@ -30,11 +30,19 @@
   <li><strong>Tus viviendas</strong>: plantas, habitaciones, planos, decoración y las imágenes de los planos que importes. Se guardan solo en tu iPhone (y en sus copias de seguridad, si las tienes activadas).</li>
   <li><strong>Tu sesión de Home Assistant</strong>: las direcciones de tu servidor y las llaves de acceso. Las llaves se guardan en el Llavero del iPhone. La app no ve tu contraseña: la escribes en la página de tu propio Home Assistant.</li>
   <li><strong>Los widgets</strong> leen un resumen de tu casa que la app deja en el propio iPhone.</li>
+  <li><strong>El Apple Watch</strong>: si usas la app del reloj, el iPhone le pasa ese resumen y las llaves de acceso a Home Assistant directamente, por la conexión cifrada entre el iPhone y su reloj.</li>
   <li><strong>La lectura de nombres y medidas de un plano</strong> se hace en el iPhone, sin enviarlo a ningún sitio.</li>
 </ul>
 
 <h2>Tu Home Assistant</h2>
 <p>La app habla directamente con tu servidor de Home Assistant (en tu casa o a través de tu dirección remota, como Nabu Casa). Nada de eso pasa por nosotros.</p>
+
+<h2>Compartir la casa (opcional)</h2>
+<ul>
+  <li>Si activas «Guardar la casa en Home Assistant», el plano y la decoración se guardan también en tu propio Home Assistant, en un panel oculto, para que lo reciban las personas que usen la app con él. Nunca en servidores nuestros.</li>
+  <li>Si envías una invitación, es un archivo con el plano y las direcciones de tu Home Assistant que mandas tú, por el medio que elijas.</li>
+  <li>En ningún caso se comparten contraseñas ni llaves de acceso: cada persona entra con su propio usuario de Home Assistant.</li>
+</ul>
 
 <h2>El lector automático de planos (opcional)</h2>
 <p>Si usas «Dibujar las habitaciones automáticamente», la app te pide permiso cada vez antes de enviar nada. Se envía solo la imagen de la planta que has recortado, su escala y los textos leídos en ella, a nuestro servidor (alojado en Cloudflare). El servidor la pasa a Claude, de Anthropic, que devuelve las habitaciones dibujadas.</p>
@@ -70,11 +78,19 @@
   <li><strong>Your homes</strong>: floors, rooms, floor plans, decoration and any floor plan images you import. They are stored only on your iPhone (and in its backups, if you have them turned on).</li>
   <li><strong>Your Home Assistant session</strong>: your server addresses and access keys. The keys are stored in the iPhone Keychain. The app never sees your password: you type it on your own Home Assistant's page.</li>
   <li><strong>Widgets</strong> read a summary of your home that the app keeps on the iPhone itself.</li>
+  <li><strong>Apple Watch</strong>: if you use the watch app, your iPhone passes that summary and your Home Assistant access keys directly to it, over the encrypted connection between the iPhone and its watch.</li>
   <li><strong>Reading room names and sizes from a floor plan</strong> happens on the iPhone, without sending it anywhere.</li>
 </ul>
 
 <h2>Your Home Assistant</h2>
 <p>The app talks directly to your Home Assistant server (at home, or through your remote address such as Nabu Casa). None of that goes through us.</p>
+
+<h2>Sharing your home (optional)</h2>
+<ul>
+  <li>If you turn on “Save the home in Home Assistant”, the floor plan and decoration are also saved in your own Home Assistant, in a hidden dashboard, so that people who use the app with it receive them. Never on our servers.</li>
+  <li>If you send an invitation, it is a file with the floor plan and your Home Assistant addresses that you send yourself, by whatever means you choose.</li>
+  <li>Passwords and access keys are never shared: each person signs in with their own Home Assistant user.</li>
+</ul>
 
 <h2>Automatic floor plan reader (optional)</h2>
 <p>If you use “Draw the rooms automatically”, the app asks for your permission every time before sending anything. Only the image of the floor you cropped, its scale and the text read from it are sent to our server (hosted on Cloudflare), which passes them to Claude, by Anthropic, and returns the drawn rooms.</p>
